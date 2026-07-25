@@ -1,3 +1,3 @@
-import bdentalocala from "./bdentalocala.js";
+import calahillsendo from "./calahillsendo.js";
 
-export default bdentalocala;
+export default calahillsendo;

@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="B Dental Family Dentistry" description="" />
+      <SEO title="Cala Hills Endodontics" description="" />
       <div
         className="hero-wrapper"
         style={{
