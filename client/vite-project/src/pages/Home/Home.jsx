@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Jack Haney DDS" description="" />
+      <SEO title="B Dental Family Dentistry" description="" />
       <div
         className="hero-wrapper"
         style={{

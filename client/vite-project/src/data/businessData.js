@@ -1,3 +1,3 @@
-import drjackhaney from "./drjackhaney.js";
+import bdentalocala from "./bdentalocala.js";
 
-export default drjackhaney;
+export default bdentalocala;
