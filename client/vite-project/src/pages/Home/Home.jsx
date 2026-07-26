@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Cala Hills Endodontics" description="" />
+      <SEO title="Christie Dental at Paddock Park" description="" />
       <div
         className="hero-wrapper"
         style={{
