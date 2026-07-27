@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Christie Dental at Paddock Park" description="" />
+      <SEO title="Liverpool Dentistry, PC Timothy B. Kaltaler, DDS" description="" />
       <div
         className="hero-wrapper"
         style={{

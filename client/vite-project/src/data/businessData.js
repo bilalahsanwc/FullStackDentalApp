@@ -1,3 +1,3 @@
-import cdatpaddockpark from "./cdatpaddockpark.js";
+import liverpooldentistry from "./liverpooldentistry.js";
 
-export default cdatpaddockpark;
+export default liverpooldentistry;
