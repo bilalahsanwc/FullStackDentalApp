@@ -1,3 +1,3 @@
-import liverpooldentistry from "./liverpooldentistry.js";
+import dentalcareonportroyal from "./dentalcareonportroyal.js";
 
-export default liverpooldentistry;
+export default dentalcareonportroyal;

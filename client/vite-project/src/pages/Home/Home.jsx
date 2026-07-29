@@ -72,7 +72,10 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Liverpool Dentistry, PC Timothy B. Kaltaler, DDS" description="" />
+      <SEO
+        title="Dental Care on Port Royal"
+        description=""
+      />
       <div
         className="hero-wrapper"
         style={{
