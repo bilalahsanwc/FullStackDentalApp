@@ -1,3 +1,3 @@
-import dentalcareonportroyal from "./dentalcareonportroyal.js";
+import franklindentalcare from "./franklindentalcare.js";
 
-export default dentalcareonportroyal;
+export default franklindentalcare;
