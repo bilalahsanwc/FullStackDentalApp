@@ -1,3 +1,3 @@
-import franklindentalcare from "./franklindentalcare.js";
+import madisonsquarefamilydental from "./madisonsquarefamilydental.js";
 
-export default franklindentalcare;
+export default madisonsquarefamilydental;
