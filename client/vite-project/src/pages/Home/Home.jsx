@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Family Dental Care of Smyrna" description="" />
+      <SEO title="Smyrna Dental Center" description="" />
       <div
         className="hero-wrapper"
         style={{
