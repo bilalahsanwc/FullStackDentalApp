@@ -1,3 +1,3 @@
-import indianhillsdentistry from "./indianhillsdentistry.js";
+import dentalcareofhendersonville from "./dentalcareofhendersonville.js";
 
-export default indianhillsdentistry;
+export default dentalcareofhendersonville;
