@@ -104,6 +104,6 @@ header {
 
 .header-content img {
   filter: brightness(0) invert(1);
-  width: 50px;
+  width: 100px;
   height: auto;
 }

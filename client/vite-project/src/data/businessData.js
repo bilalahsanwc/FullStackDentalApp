@@ -1,3 +1,3 @@
-import smyrnadentalcenter from "./smyrnadentalcenter.js";
+import indianhillsdentistry from "./indianhillsdentistry.js";
 
-export default smyrnadentalcenter;
+export default indianhillsdentistry;
