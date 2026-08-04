@@ -1,3 +1,3 @@
-import rockhillsdentalcare from "./rockhillsdentalcare.js";
+import longhollowdental from "./longhollowdental.js";
 
-export default rockhillsdentalcare;
+export default longhollowdental;
