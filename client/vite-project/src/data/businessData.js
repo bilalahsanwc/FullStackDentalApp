@@ -1,3 +1,3 @@
-import hillcrestdental from "./hillcrestdental.js";
+import morrisbraces from "./morrisbraces.js";
 
-export default hillcrestdental;
+export default morrisbraces;
