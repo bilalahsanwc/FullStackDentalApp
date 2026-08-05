@@ -1,3 +1,3 @@
-import longhollowdental from "./longhollowdental.js";
+import hillcrestdental from "./hillcrestdental.js";
 
-export default longhollowdental;
+export default hillcrestdental;
