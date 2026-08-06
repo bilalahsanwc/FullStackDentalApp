@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Morris Orthodontics Care" description="" />
+      <SEO title="Aurora Dentistry" description="" />
       <div
         className="hero-wrapper"
         style={{

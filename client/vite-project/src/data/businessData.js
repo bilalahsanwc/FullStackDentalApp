@@ -1,3 +1,3 @@
-import morrisbraces from "./morrisbraces.js";
+import auroradentistry from "./auroradentistry.js";
 
-export default morrisbraces;
+export default auroradentistry;
