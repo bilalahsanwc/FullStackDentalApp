@@ -1,3 +1,3 @@
-import auroradentistry from "./auroradentistry.js";
+import luminousdentalstudio from "./luminousdentalstudio.js";
 
-export default auroradentistry;
+export default luminousdentalstudio;
