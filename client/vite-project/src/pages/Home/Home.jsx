@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Luminous Dental Studio" description="" />
+      <SEO title="West Prosper Family Dental" description="" />
       <div
         className="hero-wrapper"
         style={{
