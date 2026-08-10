@@ -1,3 +1,3 @@
-import westprosperdental from "./westprosperdental.js";
+import luxuridental from "./luxuridental.js";
 
-export default westprosperdental;
+export default luxuridental;
