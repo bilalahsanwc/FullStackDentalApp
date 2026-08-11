@@ -1,3 +1,3 @@
-import luxuridental from "./luxuridental.js";
+import aboutfacesurgery from "./aboutfacesurgery.js";
 
-export default luxuridental;
+export default aboutfacesurgery;

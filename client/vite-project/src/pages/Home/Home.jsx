@@ -72,7 +72,7 @@ function Home() {
   const maxIndex = testimonials.length - 1;
   return (
     <div className="homepage">
-      <SEO title="Luxuri Dental" description="" />
+      <SEO title="About Face Oral & Facial Surgery" description="" />
       <div
         className="hero-wrapper"
         style={{
